@@ -1,0 +1,7 @@
+# Main library
+selenium
+# .env support
+dotenv
+# GUI Interaction
+pyautogui
+pywinauto
